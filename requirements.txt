@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-groq
+langchain-openai
+dotenv
+pydantic
+langgraph-checkpoint-sqlite
+sqlalchemy
+streamlit
+
+python-dotenv
